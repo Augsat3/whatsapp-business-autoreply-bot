@@ -1,0 +1,110 @@
+{
+  "business": {
+    "business_name": "Acme Store",
+    "support_hours": "Mon-Sat, 9:00 AM - 7:00 PM IST",
+    "support_email": "support@acmestore.example",
+    "support_phone": "+91 90000 00000",
+    "website_url": "https://acmestore.example",
+    "tracking_url": "https://acmestore.example/track",
+    "refund_policy_url": "https://acmestore.example/refund-policy",
+    "orders_url": "https://acmestore.example/account/orders",
+    "account_url": "https://acmestore.example/account",
+    "invoices_url": "https://acmestore.example/account/invoices",
+    "shipping_info_url": "https://acmestore.example/shipping",
+    "payment_methods": "UPI, credit/debit cards, net banking and cash on delivery",
+    "delivery_time": "3-5 business days",
+    "cancellation_fee_policy": "Orders cancelled before dispatch are free to cancel; after dispatch a small fee may apply",
+    "newsletter_url": "https://acmestore.example/newsletter",
+    "review_url": "https://acmestore.example/reviews"
+  },
+  "thresholds": {
+    "note": "Chosen on the validation set by the notebook (never on test). Re-run the notebook to recalibrate.",
+    "distilbert": {
+      "auto_reply_threshold": 0.96,
+      "clarify_threshold": 0.72
+    },
+    "tfidf": {
+      "auto_reply_threshold": 0.88,
+      "clarify_threshold": 0.44
+    }
+  },
+  "always_handoff_intents": [
+    "contact_human_agent"
+  ],
+  "greetings": [
+    "hi",
+    "hii",
+    "hello",
+    "hey",
+    "hai",
+    "good morning",
+    "good afternoon",
+    "good evening",
+    "vanakkam",
+    "namaste"
+  ],
+  "messages": {
+    "greeting": "Hi! Welcome to {business_name}. How can I help you today? You can ask about orders, delivery, refunds, payments, invoices or your account.",
+    "clarify": "Sorry, I want to be sure I understood. Did you mean one of these?",
+    "handoff": "Thanks for your message. I'm connecting you with a member of our {business_name} team, who will reply here during {support_hours}. You can also email {support_email}.",
+    "fallback_out_of_scope": "Sorry, I can only help with {business_name} orders, delivery, refunds, payments, invoices and accounts. A team member will follow up during {support_hours}."
+  },
+  "intent_labels": {
+    "cancel_order": "Cancel an order",
+    "change_order": "Change an order",
+    "change_shipping_address": "Change address",
+    "check_cancellation_fee": "Cancellation fee",
+    "check_invoice": "Check an invoice",
+    "check_payment_methods": "Payment methods",
+    "check_refund_policy": "Refund policy",
+    "complaint": "Make a complaint",
+    "contact_customer_service": "Customer service",
+    "contact_human_agent": "Talk to a human",
+    "create_account": "Create account",
+    "delete_account": "Delete account",
+    "delivery_options": "Delivery options",
+    "delivery_period": "Delivery time",
+    "edit_account": "Edit account",
+    "get_invoice": "Get an invoice",
+    "get_refund": "Get a refund",
+    "newsletter_subscription": "Newsletter",
+    "payment_issue": "Payment problem",
+    "place_order": "Place an order",
+    "recover_password": "Reset password",
+    "registration_problems": "Sign-up problem",
+    "review": "Leave a review",
+    "set_up_shipping_address": "Add address",
+    "switch_account": "Switch account",
+    "track_order": "Track my order",
+    "track_refund": "Track my refund"
+  },
+  "templates": {
+    "cancel_order": "You can cancel an order from {orders_url} (open the order and tap Cancel). {cancellation_fee_policy}. Need help? Reply 'agent'.",
+    "change_order": "To change items in an order that has not shipped yet, open {orders_url} and choose Edit order. If the option is missing, the order has already been dispatched.",
+    "change_shipping_address": "You can update the delivery address for an undispatched order at {orders_url}. Once an order ships, the address can no longer be changed.",
+    "check_cancellation_fee": "{cancellation_fee_policy}. Full details: {refund_policy_url}",
+    "check_invoice": "All your invoices are available at {invoices_url}. Log in to view or download them.",
+    "check_payment_methods": "{business_name} accepts {payment_methods}.",
+    "check_refund_policy": "Our refund policy is here: {refund_policy_url}. Refunds are issued to the original payment method once the return is approved.",
+    "complaint": "We're sorry about your experience. Please share your order number and details here, or email {support_email}. Our team will review it during {support_hours}.",
+    "contact_customer_service": "Our customer service team is available {support_hours} at {support_phone} or {support_email}.",
+    "contact_human_agent": "Sure, I'm connecting you with a member of our team. They will reply here during {support_hours}.",
+    "create_account": "You can create a {business_name} account in under a minute at {account_url}.",
+    "delete_account": "To delete your account, go to {account_url} > Settings > Delete account. This permanently removes your order history.",
+    "delivery_options": "Delivery options and charges are listed at {shipping_info_url}.",
+    "delivery_period": "Standard delivery takes {delivery_time}. You can track a shipped order at {tracking_url}.",
+    "edit_account": "You can edit your name, phone, email and addresses at {account_url}.",
+    "get_invoice": "You can download a GST invoice for any order at {invoices_url}.",
+    "get_refund": "To request a refund, open the order at {orders_url} and choose Return / Refund. Policy details: {refund_policy_url}",
+    "newsletter_subscription": "You can subscribe to or unsubscribe from our newsletter at {newsletter_url}.",
+    "payment_issue": "Sorry about the payment trouble. If money was deducted but the order failed, it is usually reversed automatically within 5-7 business days. Still stuck? Email {support_email}.",
+    "place_order": "You can place an order at {website_url}. We accept {payment_methods}.",
+    "recover_password": "Reset your password at {account_url} using 'Forgot password'. A reset link will be sent to your registered email.",
+    "registration_problems": "Sorry you're having trouble signing up. Please try again at {account_url}, or email {support_email} with a screenshot of the error.",
+    "review": "We'd love your feedback! You can leave a review at {review_url}.",
+    "set_up_shipping_address": "You can add a new shipping address at {account_url} > Addresses.",
+    "switch_account": "To switch accounts, log out at {account_url} and log in with the other account.",
+    "track_order": "You can track your order at {tracking_url} using your order number. Standard delivery takes {delivery_time}.",
+    "track_refund": "You can check your refund status at {orders_url}. Approved refunds reach your account within 5-7 business days."
+  }
+}
